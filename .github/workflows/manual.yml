@@ -1,0 +1,13 @@
+name: Manual
+on:
+  workflow_dispatch:
+    inputs:
+      greeting: string
+      default: Hello
+      required: true
+      description: A Cheerful World
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "${{ inputs.greeting }}"
